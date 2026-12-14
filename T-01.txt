@@ -1,0 +1,10 @@
+
+Card Serial: T-01
+
+User Story:
+As a Team Leader,
+I want to login to the system,
+So that I can manage team activities.
+
+Acceptance Criteria:
+- System grants access to the team dashboard.
