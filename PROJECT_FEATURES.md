@@ -1,5 +1,3 @@
-
-
 \# Implemented Features
 
 
@@ -11,4 +9,9 @@
 \- Provides access to the team dashboard.
 
 
+## T-02: View Employee List
+
+\- Allows the Team Leader to view the employee list.
+
+\- Displays the list of team members.
 

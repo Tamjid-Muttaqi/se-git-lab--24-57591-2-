@@ -1,0 +1,10 @@
+
+Card Serial: T-02
+
+User Story:
+As a Team Leader,
+I want to view the employee list,
+So that I can manage my team.
+
+Acceptance Criteria:
+- List of team members is displayed.
